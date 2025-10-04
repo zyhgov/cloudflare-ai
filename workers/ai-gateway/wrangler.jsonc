@@ -1,0 +1,26 @@
+// workers/ai-gateway/wrangler.jsonc
+
+{
+    // Worker 的项目名称
+    "name": "cloudflare-ai-web-api",
+    
+    // 主代码入口
+    "main": "src/index.ts",
+    
+    // 确保使用最新的兼容性日期
+    "compatibility_date": "2025-10-04", 
+    
+    // 路由类型设置为 Module Worker
+    // "type": "module",
+
+    // 环境变量配置 (vars)
+    "vars": {
+        // 您的 Cloudflare 账户 ID (CF_ACCOUNT_ID)
+        "CF_ACCOUNT_ID": "9c928de2c73dab8e3c9303f39e20d733" 
+    },
+
+    // 环境配置 (保持默认，如果没有特殊需求)
+    "env": {
+        // 可以在这里配置不同的环境，例如 staging/production
+    }
+}
